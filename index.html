@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión de Películas</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>Sistema de Gestión de Películas</h1>
+
+       
+        <form id="formPeliculas">
+
+            <input type="text" id="titulo" placeholder="Título">
+
+            <input type="text" id="director" placeholder="Director">
+
+            <input type="number" id="anio" placeholder="Año">
+
+            <select id="categoria">
+                <option value="">Seleccione categoría</option>
+                <option value="Acción">Acción</option>
+                <option value="Comedia">Comedia</option>
+                <option value="Drama">Drama</option>
+                <option value="Terror">Terror</option>
+            </select>
+
+            <button type="submit">
+                Guardar Película
+            </button>
+
+        </form>
+
+
+        <input
+            type="text"
+            id="buscar"
+            placeholder="Buscar por título">
+
+
+        <select id="filtroCategoria">
+            <option value="Todas">Todas</option>
+            <option value="Acción">Acción</option>
+            <option value="Comedia">Comedia</option>
+            <option value="Drama">Drama</option>
+            <option value="Terror">Terror</option>
+        </select>
+
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>Título</th>
+                    <th>Director</th>
+                    <th>Año</th>
+                    <th>Categoría</th>
+                    <th>Acciones</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="tablaPeliculas">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
